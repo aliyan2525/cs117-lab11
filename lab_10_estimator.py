@@ -11,4 +11,4 @@ print("Student:", student_name)
 print("Total storage (MB):", total_mb) 
 print("Approx. total storage (GB):", total_gb) 
 print("Ideal transfer time (seconds):", transfer_seconds)
-print("Ideal transfer time (minutes):", transfer_minutes)
+print("Ideal transfer time (minutes):", transfer_minutes)//Changed line 
