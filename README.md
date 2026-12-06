@@ -1,4 +1,4 @@
-# Storage Estimator
+# Storage Estimator -Main Version
 
 ## Purpose
 This Python program estimates the total storage used by a set of files and the ideal time needed to upload them at a given speed. It converts storage from MB to GB and transfer time from seconds to minutes.
